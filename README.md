@@ -158,3 +158,13 @@ inválida cancela la importación con un mensaje que indica la fila y el motivo.
   de la radio (nunca se escribe una plantilla vacía).
 - La lectura es no destructiva; guarda siempre un `.ICF` de respaldo antes de
   escribir.
+
+## Programa original (ingeniería inversa)
+
+F420 Studio sustituye a **CS-F300 / `ICCF300.EXE`** de Icom (MS-DOS, 1997-1998),
+ejecutado en DOSBox. Estas capturas del programa original están en
+`docs/cs-f300_pantalla_inicio.png` y `docs/cs-f300_canales.png`:
+
+![Pantalla de inicio de CS-F300](docs/cs-f300_pantalla_inicio.png)
+
+![Tabla de canales de CS-F300](docs/cs-f300_canales.png)
