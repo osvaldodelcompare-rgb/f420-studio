@@ -4,6 +4,7 @@ Aplicación de escritorio en Python (tkinter/ttk) para programar la radio
 **Icom IC-F420-11** en Linux, pensada como sustituto moderno de `ICCF300.EXE`
 (MS-DOS). Lee, edita, guarda e intercambia la programación en formato `.ICF`
 y puede leerla/escribirla por el puerto serie.
+<img width="1269" height="764" alt="imagen" src="https://github.com/user-attachments/assets/b17bdf73-61b5-473a-af77-beb38f0bab92" />
 
 ## Requisitos
 
