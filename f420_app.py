@@ -50,7 +50,7 @@ def _fmt_mhz(hz: int) -> str:
 
 
 class F420Studio(tk.Tk):
-    def __init__(self) -> None:
+    def __init__(self, initial_file: str | None = None) -> None:
         super().__init__()
         self.title(APP_TITLE)
         self.geometry("1260x850")
@@ -72,6 +72,8 @@ class F420Studio(tk.Tk):
         self._refresh_table()
         self._load_channel_into_editor(1)
         self._log("F420 Studio iniciado. Abre un archivo .ICF o lee desde la radio.")
+        if initial_file:
+            self.after(50, lambda: self._open_path(initial_file))
         self.after(80, self._poll_queue)
 
     # ------------------------------------------------------------------ estilo
@@ -513,6 +515,9 @@ class F420Studio(tk.Tk):
                        ("Todos los archivos", "*")])
         if not path:
             return
+        self._open_path(path)
+
+    def _open_path(self, path: str) -> None:
         try:
             icf = core.IcfFile.load(path)
         except core.IcfError as exc:
@@ -781,7 +786,8 @@ class F420Studio(tk.Tk):
 
 
 def main() -> int:
-    app = F420Studio()
+    import sys
+    app = F420Studio(initial_file=sys.argv[1] if len(sys.argv) > 1 else None)
     app.mainloop()
     return 0
 
