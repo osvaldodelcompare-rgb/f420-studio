@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Lanzador de F420 Studio (Icom IC-F420-11)
+cd "$(dirname "$0")" || exit 1
+exec python3 f420_app.py "$@"
